@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SolveToStop Support</title>
+<meta name="description" content="Get help with the SolveToStop alarm app.">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #F6F7FB; --surface: #FFFFFF; --text: #14161F; --muted: #5B6072;
+  --border: #E3E5EE; --accent: #4C57E3; --accent-text: #3A44C9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0E0F14; --surface: #181A22; --text: #F2F3F7; --muted: #A3A8B8;
+    --border: #2A2D39; --accent: #8F97FF; --accent-text: #A9AFFF;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  overflow-wrap: break-word;
+}
+@media (max-width: 480px) { h1 { font-size: 28px; } main { padding-top: 28px; } }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+header.bar { border-bottom: 1px solid var(--border); background: var(--surface); }
+header.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--text); text-decoration: none; font-size: 18px; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; }
+nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 15px; }
+nav a:first-child { margin-left: 0; }
+nav a[aria-current="page"], nav a:hover { color: var(--accent-text); }
+main { padding: 40px 0 56px; }
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+h2 { font-size: 22px; margin: 36px 0 8px; }
+h3 { font-size: 18px; margin: 26px 0 6px; }
+p, li { color: var(--text); }
+.lede { color: var(--muted); font-size: 18px; margin-top: 0; }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+a { color: var(--accent-text); }
+strong { font-weight: 650; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 20px 22px; margin: 22px 0;
+}
+.hero { text-align: center; padding: 24px 0 8px; }
+.hero img { width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 8px 28px rgba(76, 87, 227, 0.25); }
+.hero h1 { margin-top: 20px; }
+.button {
+  display: inline-block; background: var(--accent); color: #FFFFFF; text-decoration: none;
+  font-weight: 600; padding: 13px 24px; border-radius: 999px; margin-top: 12px;
+}
+@media (prefers-color-scheme: dark) { .button { color: #0E0F14; } }
+.links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 32px; }
+.links a.card { display: block; margin: 0; text-decoration: none; color: var(--text); }
+.links a.card span { display: block; color: var(--muted); font-size: 15px; margin-top: 4px; }
+footer { border-top: 1px solid var(--border); padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
+footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="../"><img src="../icon.png" alt="">SolveToStop</a>
+  <nav><a href="../support/" aria-current="page">Support</a><a href="../privacy/">Privacy</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>SolveToStop Support</h1>
+<p>Need help, found a bug, or have an idea? Email us at <a href="mailto:ahsan.mehmood.chughtai@gmail.com">ahsan.mehmood.chughtai@gmail.com</a>. We read every message.</p>
+<p>The fastest way to reach us is from the app: open <strong>Settings → Contact Us</strong>. The email it creates already includes your app version, iOS version, and device model, which helps us fix problems faster.</p>
+<h2>Common Questions</h2>
+<h3>My alarm didn't ring</h3>
+<ul><li>In SolveToStop, open <strong>Settings</strong> and check that <strong>Alarms</strong> shows <strong>Granted</strong>. If it's off, turn alarm access back on for SolveToStop in the iOS Settings app. Without it, iOS won't let alarms go off.</li><li>Use <strong>Settings → Test Alarm</strong>. It rings in 15 seconds. Lock your phone to hear it exactly the way a real alarm sounds.</li><li>Check that the alarm is switched on in the Alarms list and that its repeat days are set the way you expect.</li></ul>
+<h3>How do I stop an alarm?</h3>
+<p>Solve the challenge. Tapping Stop on the alarm opens the app, but it doesn't end the alarm. If you ignore it, it rings again six more times over the next 15 minutes. Too many wrong answers bring a fresh set of questions.</p>
+<h3>Will it ring in Silent mode or with Focus on?</h3>
+<p>Yes. Once you allow alarms, SolveToStop rings through Silent mode, Focus, and Do Not Disturb.</p>
+<h3>Can I make the challenge easier or harder?</h3>
+<p>Yes. Each alarm has its own challenge type, difficulty, and number of questions, which you can change when you edit it. <strong>Settings</strong> sets the defaults for new alarms.</p>
+<h3>Where is my data stored?</h3>
+<p>Your alarms, settings, and wake-up history stay on your device. We don't have accounts, and we can't see your alarms. See our <a href="../privacy/">Privacy Policy</a> for details.</p>
+<h3>How do I delete my data?</h3>
+<p>Deleting the app removes all alarms, settings, and history stored on your device.</p>
+</div></main>
+<footer><div class="wrap">
+  © 2026 SolveToStop · <a href="../support/">Support</a> · <a href="../privacy/">Privacy Policy</a>
+</div></footer>
+</body>
+</html>
